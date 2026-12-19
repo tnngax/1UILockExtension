@@ -1,7 +1,7 @@
 <img width="3000" height="1080"  src="https://github.com/tnngax/1UILockExtension/blob/main/public/assets/banner.png" />
 
 # 1UILockExtension
-Extension for **OneUI's lock screen**
+Extension for **OneUI's lock screen.**
 
 ## General
 This is a **Xposed module**. This module brings the **extensions for your OneUI lock screen.**
@@ -17,8 +17,8 @@ This is a **Xposed module**. This module brings the **extensions for your OneUI 
 
 ## Requirements
 
-- Device is running **OneUI 6.1**
-- Device is **rooted and Xposed installed** **(LSPosed, Vector Xposed, etc.)**
+- Device is running **OneUI 6.1 **
+- Device is **rooted and Xposed installed** **(LSPosed, Vector Xposed, etc.).**
 
 ## Features
 - Blur texture on **Lock screen clock, Built-in widget, Music player, Nofitication bars, Left and right shortcuts.**
@@ -31,15 +31,15 @@ This is a **Xposed module**. This module brings the **extensions for your OneUI 
 ## Apply
 
 - **Install** this module from GitHub [**release page**](https://github.com/tnngax/1UILockExtension/releases).
-- Grant the **root permission** in your **Root manager** **(Magisk, KernelSU, APatch, etc.)**
+- Grant the **root permission** in your **Root manager** **(Magisk, KernelSU, APatch, etc.).**
 - Open your **Xposed Manager**, turn on the **module** and enable the **required scope:**
 > *com.android.systemui*
 > *com.samsung.android.app.clockpack*
-- or select the **Use the what the module asks for** in the **Choose** tab
+- or select the **Use the what the module asks for** in the **Choose** tab.
 - Restart **SystemUI** in **the app** or your **Root manager** to apply changes.
 
 ## License
-This module is licensed under the **MIT License**
+This module is licensed under the **MIT Licensem**
 > *MIT License*
 >
 > *Copyright (c) 2026 tnngax*

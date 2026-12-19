@@ -17,11 +17,11 @@ This is a **Xposed module**. This module brings the **extensions for your OneUI 
 
 ## Requirements
 
-- Device is running **OneUI 6.1 **
+- Device is running **OneUI 6.1**
 - Device is **rooted and Xposed installed** **(LSPosed, Vector Xposed, etc.).**
 
 ## Features
-- Blur texture on **Lock screen clock, Built-in widget, Music player, Nofitication bars, Left and right shortcuts.**
+- Blur texture on **Lock screen clock, Built-in widget, Music player, Notification bars, Left and right shortcuts.**
 - iOS 16 style on **Lock screen clock**.
 
 ## Screenshots

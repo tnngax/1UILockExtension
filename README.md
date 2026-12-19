@@ -9,7 +9,7 @@ This is a **Xposed module**. This module brings the **extensions for your OneUI 
 
 > ***WARNING:** You should install this module from **GitHub**. any other sources of this app might be **tampered.***
 
-> ***WARNING:** We are **not responsible** for **bricked device, bootloops or system crashes** because **your failure when you use this module.***
+> ***WARNING:** We are **not responsible** for **bricked device, bootloops or system crashes** because **this module.***
 
 > ***INFO**: This module is tested on **Galaxy A04** `(SM-A045F)`, running **OneUI 6.1** `A045FXXSGEZH2`.*
 

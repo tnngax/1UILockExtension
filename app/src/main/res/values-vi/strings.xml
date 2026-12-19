@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">1UILockExtension</string>
+    <string name="xposed_description">Phần mở rộng cho màn hình khoá của OneUI</string>
+
+    <!-- Status card -->
+    <string name="status_checking_title">Đang kiểm tra…</string>
+    <string name="status_active_title">Đang hoạt động</string>
+    <string name="status_active_env_format">%1$s ● %2$s</string>
+    <string name="status_active_unknown">Không thể đọc thông tin root và Xposed</string>
+    <string name="status_root_unknown">Root</string>
+    <string name="status_xposed_unknown">Chưa rõ Xposed</string>
+    <string name="status_needs_setup_title">Cần thiết lập</string>
+    <string name="status_needs_root_body">Hãy thử cấp quyền root trong trình quản lý Root</string>
+    <string name="status_needs_xposed_body">Hãy thử bật module này trong trình quản lý Xposed</string>
+    <string name="status_inactive_title">Chưa hoạt động</string>
+    <string name="status_inactive_body">Hãy thử cấp quyền root trong trình quản lý Root và bật module này trong trình quản lý Xposed</string>
+    <string name="status_recheck_button">Kiểm tra lại</string>
+    <string name="status_recheck_active_toast">Module đang hoạt động.</string>
+    <string name="status_recheck_needs_root_toast">Chưa có quyền root.</string>
+    <string name="status_recheck_needs_xposed_toast">Chưa bật module trong trình quản lý Xposed.</string>
+    <string name="status_recheck_inactive_toast">Chưa có quyền root và chưa bật module Xposed.</string>
+    <string name="cd_status_icon">Biểu tượng trạng thái module</string>
+
+    <!-- Control cards -->
+    <string name="section_active_hooks">Cài đặt</string>
+    <string name="clock_title">Đồng hồ màn hình khóa</string>
+    <string name="clock_toggle_cd">Bật hoặc tắt nền mờ đồng hồ</string>
+    <string name="clock_opacity_label">Độ trong suốt</string>
+    <string name="clock_opacity_value">%1$d%%</string>
+    <string name="clock_opacity_slider_cd">Thanh chỉnh độ trong suốt nền mờ đồng hồ</string>
+    <string name="cd_clock_icon">Biểu tượng đồng hồ</string>
+    <string name="clock_layout_label">Phong cách</string>
+    <string name="clock_layout_time_top">Mặc định</string>
+    <string name="clock_layout_date_top">iOS 16</string>
+
+    <string name="widget_title">Built-in widget</string>
+    <string name="widget_toggle_cd">Bật hoặc tắt nền mờ built-in widget</string>
+    <string name="widget_opacity_slider_cd">Thanh chỉnh độ trong suốt nền mờ built-in widget</string>
+    <string name="cd_widget_icon">Biểu tượng built-in widget</string>
+
+    <string name="music_title">Trình phát nhạc</string>
+    <string name="music_toggle_cd">Bật hoặc tắt nền mờ trình phát nhạc</string>
+    <string name="music_opacity_slider_cd">Thanh chỉnh độ trong suốt nền mờ trình phát nhạc</string>
+    <string name="cd_music_icon">Biểu tượng trình phát nhạc</string>
+
+    <string name="notification_title">Thông báo</string>
+    <string name="notification_toggle_cd">Bật hoặc tắt nền mờ thông báo</string>
+    <string name="notification_opacity_slider_cd">Thanh chỉnh độ trong suốt nền mờ thông báo</string>
+    <string name="cd_notification_icon">Biểu tượng thông báo</string>
+
+    <string name="shortcut_title">Phím tắt trái, phải</string>
+    <string name="shortcut_toggle_cd">Bật hoặc tắt nền mờ phím tắt trái và phải</string>
+    <string name="shortcut_opacity_slider_cd">Thanh chỉnh độ trong suốt nền mờ phím tắt</string>
+    <string name="cd_shortcut_icon">Biểu tượng phím tắt</string>
+
+    <!-- Toolbar / SystemUI restart -->
+    <string name="cd_restart_systemui">Khởi động lại SystemUI</string>
+    <string name="restart_systemui_dialog_title">Khởi động lại SystemUI?</string>
+    <string name="restart_systemui_dialog_message">Thiết bị sẽ khởi động lại SystemUI để áp dụng thay đổi</string>
+    <string name="restart_systemui_confirm">OK</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="restart_systemui_success">Đang khởi động lại SystemUI…</string>
+    <string name="restart_systemui_failed">Không thể khởi động lại SystemUI. Hãy kiểm tra quyền root.</string>
+</resources>

@@ -7,7 +7,7 @@ Extension for **OneUI's lock screen.**
 This is a **Xposed module**. This module brings the **extensions for your OneUI lock screen.**
 > ***WARNING:** This module is still in **beta**, can **expect some bugs.***
 
-> ***WARNING:** You should install this module from **GitHub**. any other sources of this app might be **tampered.***
+> ***WARNING:** You should install this module from **GitHub**. Any other sources of this app might be **tampered.***
 
 > ***WARNING:** We are **not responsible** for **bricked device, bootloops or system crashes** because **this module.***
 

@@ -39,7 +39,7 @@ This is a **Xposed module**. This module brings the **extensions for your OneUI 
 - Restart **SystemUI** in **the app** or your **Root manager** to apply changes.
 
 ## License
-This module is licensed under the **MIT Licensem**
+This module is licensed under the **MIT License**
 > *MIT License*
 >
 > *Copyright (c) 2026 tnngax*

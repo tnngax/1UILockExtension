@@ -15,7 +15,7 @@ This is a **Xposed module**. This module brings the **extensions for your OneUI 
 
 > ***INFO:** This module are created by [**Google AI Studio**](https://aistudio.google.com/).*
 
-> ***INFO:** In **Dec.21**, this repository will be **achieved** because now its [**OneRefined**](https://github.com/tnngax/OneRefined) module.*
+> ***INFO:** On **Dec.21**, this repository will be **achieved** because now its [**OneRefined**](https://github.com/tnngax/OneRefined) module.*
 
 ## Requirements
 
